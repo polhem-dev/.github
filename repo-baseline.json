@@ -50,6 +50,9 @@
     },
     "polhem-md": {
       "required_checks": ["build (macos-latest)", "build (ubuntu-latest)", "build (windows-latest)", "docs", "sonarcloud"]
+    },
+    "polhem-ai-apple": {
+      "required_checks": ["build", "docs", "sonarcloud"]
     }
   },
   "excluded": {
