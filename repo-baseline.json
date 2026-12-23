@@ -56,6 +56,7 @@
     }
   },
   "excluded": {
-    ".github": "The organization profile and shared documents. It has no build, so there is no check to require."
+    ".github": "The organization profile and shared documents. It has no build, so there is no check to require.",
+    "polhem-md-sandbox": "A sandbox for testing the GitHub editing of Polhem MD. Its content is test data, and it has no build."
   }
 }
