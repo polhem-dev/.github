@@ -34,7 +34,7 @@
       "required_checks": ["build", "docs", "aot"]
     },
     "polhem-oauth2": {
-      "required_checks": ["build (windows-latest)", "build (ubuntu-latest)", "build (macos-latest)"]
+      "required_checks": ["build (windows-latest)", "build (ubuntu-latest)", "build (macos-latest)", "website"]
     },
     "polhem-connector-js": {
       "required_checks": ["build (20)", "build (22)"]
