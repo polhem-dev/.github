@@ -53,6 +53,9 @@
     },
     "polhem-ai-apple": {
       "required_checks": ["build", "docs", "sonarcloud"]
+    },
+    "polhem-dev.github.io": {
+      "required_checks": []
     }
   },
   "excluded": {
