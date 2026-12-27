@@ -39,9 +39,6 @@
     "polhem-connector-js": {
       "required_checks": ["build (20)", "build (22)"]
     },
-    "polhem-northwind": {
-      "required_checks": ["Build (Server / UI / Desktop / Browser / Android)", "Build (iOS)"]
-    },
     "polhem-markdown": {
       "required_checks": ["build", "docs", "aot", "wasm", "sonarcloud"]
     },
@@ -60,6 +57,7 @@
   },
   "excluded": {
     ".github": "The organization profile and shared documents. It has no build, so there is no check to require.",
-    "polhem-md-sandbox": "A sandbox for testing the GitHub editing of Polhem MD. Its content is test data, and it has no build."
+    "polhem-md-sandbox": "A sandbox for testing the GitHub editing of Polhem MD. Its content is test data, and it has no build.",
+    "polhem-northwind": "Archived on 2026-12-26 and read-only. The maintained copy is apps/Polhem.Northwind in polhem."
   }
 }
