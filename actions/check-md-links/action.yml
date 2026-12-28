@@ -1,0 +1,13 @@
+name: Check relative markdown links
+description: Fails when a relative link in a tracked .md file points to a file or folder that does not exist.
+
+# A composite action and not a reusable workflow: the job stays in the calling repository, so its check keeps the name
+# `docs` that branch protection requires. A reusable workflow would report as `docs / <job>`.
+#
+# Callers check their repository out first and pin this action to a full commit SHA, so a change here reaches a
+# repository only through a pull request of its own.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: bash "$GITHUB_ACTION_PATH/check-md-links.sh"

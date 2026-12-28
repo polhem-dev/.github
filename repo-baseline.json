@@ -7,6 +7,10 @@
     "allow_auto_merge": true,
     "delete_branch_on_merge": true
   },
+  "security": {
+    "secret_scanning": "enabled",
+    "secret_scanning_push_protection": "enabled"
+  },
   "protection": {
     "strict": true,
     "enforce_admins": true,
@@ -37,7 +41,9 @@
       "required_checks": ["build (windows-latest)", "build (ubuntu-latest)", "build (macos-latest)", "website"]
     },
     "polhem-connector-js": {
-      "required_checks": ["build (20)", "build (22)"]
+      "$comment": "Secret scanning stays off until the package has been tested in real use.",
+      "required_checks": ["build (20)", "build (22)"],
+      "security": { "secret_scanning": "disabled", "secret_scanning_push_protection": "disabled" }
     },
     "polhem-markdown": {
       "required_checks": ["build", "docs", "aot", "wasm", "sonarcloud"]
@@ -57,6 +63,7 @@
   },
   "excluded": {
     ".github": "The organization profile and shared documents. It has no build, so there is no check to require.",
+    "polhem-brand": "The brand assets, in a private repository. It has no build.",
     "polhem-md-sandbox": "A sandbox for testing the GitHub editing of Polhem MD. Its content is test data, and it has no build.",
     "polhem-northwind": "Archived on 2026-12-26 and read-only. The maintained copy is apps/Polhem.Northwind in polhem."
   }
