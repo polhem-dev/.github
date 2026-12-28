@@ -28,6 +28,17 @@ A modular .NET framework for building definition-driven business applications.
   Blazor, on top of any Microsoft.Extensions.AI `IChatClient`: streamed replies rendered as Markdown, a live line that
   shows reasoning and tool calls, per-turn time and token usage, stop and copy. It depends on no model provider.
   [NuGet](https://www.nuget.org/packages?q=Polhem.Chat)
+- **[Polhem.AI.Apple](https://github.com/polhem-dev/polhem-ai-apple)**: Apple's on-device Foundation Models, the model
+  behind Apple Intelligence, as a Microsoft.Extensions.AI `IChatClient`. It runs on the user's Mac, iPhone or iPad, with
+  no API key and no per-token cost, from a plain `net10.0` application or an iOS app; on other platforms it reports the
+  model as unavailable. [NuGet](https://www.nuget.org/packages/Polhem.AI.Apple)
+
+## Applications
+
+- **[Polhem MD](https://github.com/polhem-dev/polhem-md)**: a free Markdown reader and editor for macOS, Windows and
+  Linux, built on Polhem.Markdown and Polhem.Chat. It opens files on the computer, in a GitHub repository or in Google
+  Drive, and an AI model of your choice can help with the writing.
+  [Download](https://github.com/polhem-dev/polhem-md/releases/latest)
 
 ## The name
 

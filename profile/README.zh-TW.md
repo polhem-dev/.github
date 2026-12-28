@@ -23,6 +23,16 @@
 - **[Polhem.Chat](https://github.com/polhem-dev/polhem-chat)**：Avalonia 的 AI 對話控制項與 Blazor 的對話元件，建立在任何
   Microsoft.Extensions.AI 的 `IChatClient` 之上：串流回覆以 Markdown 呈現、即時顯示模型的推理與工具呼叫、每輪的耗時與
   token 用量，並可停止與複製。不綁定任何模型供應商。[NuGet](https://www.nuget.org/packages?q=Polhem.Chat)
+- **[Polhem.AI.Apple](https://github.com/polhem-dev/polhem-ai-apple)**：把 Apple 裝置端的 Foundation Models（Apple Intelligence
+  背後的模型）包裝成 Microsoft.Extensions.AI 的 `IChatClient`。模型在使用者的 Mac、iPhone 或 iPad 上執行，不需要 API 金鑰，
+  也沒有 token 費用；一般的 `net10.0` 應用程式與 iOS app 都能使用，在其他平台則回報模型無法使用。
+  [NuGet](https://www.nuget.org/packages/Polhem.AI.Apple)
+
+## 應用程式
+
+- **[Polhem MD](https://github.com/polhem-dev/polhem-md)**：免費的 Markdown 閱讀與編輯工具，支援 macOS、Windows、Linux，以
+  Polhem.Markdown 與 Polhem.Chat 建構。可以開啟電腦上、GitHub repo 或 Google 雲端硬碟裡的檔案，並由你選擇的 AI 模型協助寫作。
+  [下載](https://github.com/polhem-dev/polhem-md/releases/latest)
 
 ## 名稱由來
 
